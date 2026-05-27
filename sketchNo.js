@@ -123,7 +123,6 @@ function draw() {
     wallCrash();
     drawL();
     laserCrash();
-    laserPlayerCrash();
   } 
   if (stage === 2) {
     map2(); 
@@ -392,7 +391,7 @@ function laserCrash() {
 }
 
 
-
+/*
 // 레이저와 플레이어 충돌 함수
 function laserPlayerCrash() {
   
@@ -432,7 +431,7 @@ function laserPlayerCrash() {
     }
   }
 }
-
+*/
 
 
 ///////////////////////// 스테이지 2
